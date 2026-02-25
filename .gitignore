@@ -1,0 +1,34 @@
+# OS / file manager
+.DS_Store
+Thumbs.db
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+*.coverprofile
+*.prof
+bin/
+dist/
+
+# Local binary names
+L2.16
+main
+
+mywget
